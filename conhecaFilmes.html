@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conhecendo o Tempo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:ital,wght@0,200..800;1,200..800&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Noto+Sans+Math&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Press+Start+2P&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>🌍Consulte informações meteorológicas de datas passadas:</h1>
+        <form id="cityForm">
+            <div>
+                <label for="city">Digite o Nome da Cidade:</label>
+                <input type="text" placeholder="Ex: São Paulo" id="cityInput">
+            </div>
+            <div>
+                <label for="dia">Digite a Data da Consulta:</label>
+                <input type="date" placeholder="Ex: 06/10/2009" id="diaInput">
+            </div>
+            <h2>Informações</h2>
+            <div>
+                <label for="temperatura">🌡️Temperatura</label>
+                <input type="text" class="dados" id="temperatura">
+            </div>
+            <div>
+                <label for="umidade">💧Umidade</label>
+                <input type="text" class="dados" id="umidade">
+            </div>
+            <div>
+                <label for="vento">🍃Vento</label>
+                <input type="text" class="dados" id="vento">
+            </div>
+            <div>
+                <label for="nebulosidade">☁️Nebulosidade</label>
+                <input type="text" class="dados" id="nebulosidade">
+            </div>
+
+            <div id="resultado"></div>
+            <div id="botoes">
+                <button type="submit" id="btnpesquisar">Buscar</button>
+                <button type="submit" id="btnlimpar">Limpar</button>
+            </div>
+        </form>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>
